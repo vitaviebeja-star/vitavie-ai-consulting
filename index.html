@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Виктория Данилко Шелли | Эксперт по внедрению ИИ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Как обеспечивается конфиденциальность данных и соблюдение NDA при внедрении ИИ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Мы выстраиваем закрытый цифровой контур с изолированными базами знаний и запретом на обучение публичных моделей на ваших данных. Работа ведётся в соответствии с NDA и европейскими стандартами защиты данных (EU AI Act)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "С чего начинается внедрение ИИ и сколько времени занимает запуск пилота?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Работа строится по маршруту: Диагностика → Стратегия → ИИ-решение → Внедрение. Начинаем с 30-минутной экспресс-диагностики 2–3 процессов, после чего собираем и тестируем рабочий пилот на ваших реальных задачах."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как исключаются «фантазии» нейросетей при работе с отчётами и регламентами?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для работы с документацией настраиваются персональные RAG-системы на базе ваших PDF, регламентов и баз знаний (Notion). ИИ формирует ответы строго по загруженным источникам с опорой на факты."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сможет ли команда управлять системой самостоятельно после завершения проекта?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Главная цель внедрения — полная автономия бизнеса: мы передаём готовые шаблоны, регламенты, документацию и проводим практическое обучение команды для самостоятельной работы без постоянной внешней поддержки."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><img src="logo.jpg.jpeg" alt="Vitavie AI" class="logo-img"></div>
+            <div class="lang-switcher">
+                <button type="button" onclick="setLanguage('ru')" class="lang-btn active" id="btn-ru">RU</button>
+                <button type="button" onclick="setLanguage('fr')" class="lang-btn" id="btn-fr">FR</button>
+                <button type="button" onclick="setLanguage('en')" class="lang-btn" id="btn-en">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="tagline" data-key="tagline">Виктория Данилко Шелли · эксперт по внедрению ИИ</span>
+                <h1 data-key="hero-title">ИИ-решения для бизнеса и консалтинга: от диагностики до внедрения</h1>
+                <p data-key="hero-subtitle">Нахожу процессы с измеримым эффектом, собираю стратегию, запускаю пилот и обучаю команду работать по понятному регламенту.</p>
+                <div class="hero-cta">
+                    <a href="#offer" class="btn btn-primary" data-key="cta-main">Получить план автоматизации</a>
+                    <p class="cta-hint" data-key="cta-hint">Бесплатная 30-минутная сессия. Разберем 2–3 ваших процесса.</p>
+                </div>
+                <div class="trust-badges">
+                    <span class="badge" data-key="badge-1">[✓] Безопасность Enterprise-уровня (NDA)</span>
+                    <span class="badge" data-key="badge-2">[✓] RAG-поиск по вашим документам</span>
+                    <span class="badge" data-key="badge-3">[✓] Окупаемость с первых проектов</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="image-wrapper">
+                    <img src="Profile1.jpg" alt="Viktoria Danilko Chelly" class="profile-img">
+                    <div class="floating-widget">
+                        <div class="widget-dot"></div>
+                        <span data-key="widget-text">Диагностика → Стратегия → ИИ-решение → Внедрение</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="value-proposition" id="value">
+        <div class="container">
+            <h2 class="section-title" data-key="value-title">Где ваш бизнес теряет время и ресурсы прямо сейчас</h2>
+            <p class="section-subtitle" data-key="value-subtitle">Рутинные операции перегружают ведущих специалистов и сжигают прибыль. ИИ берет на себя черновую работу, возвращая фокус на стратегию.</p>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">📄</div>
+                    <h3 data-key="card1-title">Аналитика и документация</h3>
+                    <p class="problem" data-key="card1-problem"><strong>Проблема:</strong> Дни и ночи уходят на вычитку сотен страниц регламентов, законодательства, отчетов и транскриптов.</p>
+                    <p class="solution" data-key="card1-solution"><strong>Решение:</strong> Приватный RAG-ассистент анализирует базы знаний за секунды, структурирует выводы и готовит драфты отчетов институционального качества.</p>
+                    <div class="card-result" data-key="card1-result">Результат: готовый документ за 1 рабочий день.</div>
+                    <a href="#offer" class="btn btn-primary" data-key="card1-btn" style="margin-top: 1.2rem; display: inline-block; padding: 0.65rem 1.2rem; font-size: 0.9rem;">Разобрать процесс →</a>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💼</div>
+                    <h3 data-key="card2-title">Тендеры и предложения</h3>
+                    <p class="problem" data-key="card2-problem"><strong>Проблема:</strong> Долгая подготовка коммерческих и методологических предложений снижает конверсию и затягивает сделки.</p>
+                    <p class="solution" data-key="card2-solution"><strong>Решение:</strong> Автоматическая генерация кастомизированных предложений на основе профиля клиента, прецедентов и ваших кейсов.</p>
+                    <div class="card-result" data-key="card2-result">Результат: Сборка детального предложения за 30 минут.</div>
+                    <a href="#offer" class="btn btn-primary" data-key="card2-btn" style="margin-top: 1.2rem; display: inline-block; padding: 0.65rem 1.2rem; font-size: 0.9rem;">Ускорить подготовку →</a>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚙️</div>
+                    <h3 data-key="card3-title">Мониторинг и Контент</h3>
+                    <p class="problem" data-key="card3-problem"><strong>Проблема:</strong> Сложно отслеживать активность конкурентов и изменения рынка в реальном времени, контент в соцсетях создается хаотично.</p>
+                    <p class="solution" data-key="card3-solution"><strong>Решение:</strong> Создание интеллектуальных «радаров», которые мониторят рынок, анализируют конкурентов и систематизируют контент для ваших соцсетей.</p>
+                    <div class="card-result" data-key="card3-result">Результат: Полный контроль над рынком и системный контент-план.</div>
+                    <a href="#offer" class="btn btn-primary" data-key="card3-btn" style="margin-top: 1.2rem; display: inline-block; padding: 0.65rem 1.2rem; font-size: 0.9rem;">Настроить систему →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="expertise">
+        <div class="container">
+            <div class="expertise-header">
+                <span class="tagline-small" data-key="exp-tagline">Архитектура • Безопасность • Автономия</span>
+                <h2 class="section-title" data-key="exp-title">Системный интегратор ИИ: от аудита до автономной инфраструктуры</h2>
+            </div>
+            <p class="about-text" data-key="about-text">Разберём, где ИИ даст результат именно в ваших задачах. Начнём с диагностики процесса, определим приоритеты и соберём реалистичный план: что внедрять, в каком порядке и по каким метрикам оценивать эффект.</p>
+
+            <div class="skills-grid">
+                <div class="skill-item" style="display: flex; flex-direction: column;">
+                    <span class="skill-num">01</span>
+                    <h4 data-key="skill1-title">Аудит процессов и ROI</h4>
+                    <p data-key="skill1-desc" style="margin-bottom: 1.5rem;">Декомпозиция цепочек создания ценности. Поиск «бутылочных горлышек» и расчет экономического эффекта до старта разработки.</p>
+                    <a href="#offer" class="btn btn-primary" data-key="skill1-btn" style="margin-top: auto; display: block; text-align: center; padding: 0.75rem 1rem; font-size: 0.9rem;">Заказать аудит процесса →</a>
+                </div>
+                <div class="skill-item" style="display: flex; flex-direction: column;">
+                    <span class="skill-num">02</span>
+                    <h4 data-key="skill2-title">Персональные RAG-системы</h4>
+                    <p data-key="skill2-desc" style="margin-bottom: 1.5rem;">Создание закрытых ассистентов на базе Claude, GPT и Gemini, обученных на ваших PDF и Notion. Строгая точность с цитированием.</p>
+                    <a href="#offer" class="btn btn-primary" data-key="skill2-btn" style="margin-top: auto; display: block; text-align: center; padding: 0.75rem 1rem; font-size: 0.9rem;">Собрать RAG-систему →</a>
+                </div>
+                <div class="skill-item" style="display: flex; flex-direction: column;">
+                    <span class="skill-num">03</span>
+                    <h4 data-key="skill3-title">No-code автоматизация</h4>
+                    <p data-key="skill3-desc" style="margin-bottom: 1.5rem;">Связка ИИ-моделей с рабочей средой компании: amoCRM, Telegram, WhatsApp, Google Workspace через Make и n8n.</p>
+                    <a href="#offer" class="btn btn-primary" data-key="skill3-btn" style="margin-top: auto; display: block; text-align: center; padding: 0.75rem 1rem; font-size: 0.9rem;">Настроить автоматизацию →</a>
+                </div>
+                <div class="skill-item" style="display: flex; flex-direction: column;">
+                    <span class="skill-num">04</span>
+                    <h4 data-key="skill4-title">Конфиденциальность</h4>
+                    <p data-key="skill4-desc" style="margin-bottom: 1.5rem;">Интеграция по европейским протоколам (EU AI Act, NDA). Обучаю вашу команду управлять системой самостоятельно.</p>
+                    <a href="#offer" class="btn btn-primary" data-key="skill4-btn" style="margin-top: auto; display: block; text-align: center; padding: 0.75rem 1rem; font-size: 0.9rem;">Обсудить внедрение →</a>
+                </div>
+            </div>
+
+            <div class="expertise-header" style="margin-top: 4.5rem;">
+                <span class="tagline-small" data-key="mkt-tagline">Дополнительно • Контент, маркетинг и упаковка</span>
+                <h3 class="section-title" data-key="mkt-title" style="font-size: 1.75rem;">ИИ-маркетинг, контент-продакшен и упаковка для инвесторов</h3>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-item" style="display: flex; flex-direction: column;">
+                    <span class="skill-num">M1</span>
+                    <h4 data-key="mkt1-title">Автоведение соцсетей, кросспостинг и воронки</h4>
+                    <p data-key="mkt1-desc" style="margin-bottom: 1.5rem;">Единая система генерации, адаптации и автопубликации контента под LinkedIn, Telegram, Instagram и прогревающие маркетинговые воронки.</p>
+                    <a href="#offer" class="btn btn-primary" data-key="mkt1-btn" style="margin-top: auto; display: block; text-align: center; padding: 0.75rem 1rem; font-size: 0.9rem;">Настроить контент-воронку →</a>
+                </div>
+                <div class="skill-item" style="display: flex; flex-direction: column;">
+                    <span class="skill-num">M2</span>
+                    <h4 data-key="mkt2-title">Цифровые фото-аватары</h4>
+                    <p data-key="mkt2-desc" style="margin-bottom: 1.5rem;">Создание персональных фото-аватаров и брендовых визуалов для публикаций, презентаций и рекламы без студийных съёмок.</p>
+                    <a href="#offer" class="btn btn-primary" data-key="mkt2-btn" style="margin-top: auto; display: block; text-align: center; padding: 0.75rem 1rem; font-size: 0.9rem;">Заказать фото-аватары →</a>
+                </div>
+                <div class="skill-item" style="display: flex; flex-direction: column;">
+                    <span class="skill-num">M3</span>
+                    <h4 data-key="mkt3-title">AI-видеовизитки и ролики</h4>
+                    <p data-key="mkt3-desc" style="margin-bottom: 1.5rem;">Создание экспертных видеовизиток, коротких роликов и мультиязычной адаптации (RU / FR / EN) для личного бренда.</p>
+                    <a href="#offer" class="btn btn-primary" data-key="mkt3-btn" style="margin-top: auto; display: block; text-align: center; padding: 0.75rem 1rem; font-size: 0.9rem;">Обсудить видеовизитку →</a>
+                </div>
+                <div class="skill-item" style="display: flex; flex-direction: column;">
+                    <span class="skill-num">M4</span>
+                    <h4 data-key="mkt4-title">Питчи и презентации для инвесторов</h4>
+                    <p data-key="mkt4-desc" style="margin-bottom: 1.5rem;">Комплексная упаковка проектов для представления инвесторам и партнёрам: бизнес-планы, питч-деки, видеопрезентации и адаптация на разные языки (RU / FR / EN).</p>
+                    <a href="#offer" class="btn btn-primary" data-key="mkt4-btn" style="margin-top: auto; display: block; text-align: center; padding: 0.75rem 1rem; font-size: 0.9rem;">Подготовить питч-дек →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="process">
+        <div class="container">
+            <h3 class="process-title" data-key="proc-title">Понятный путь к результату: 3 шага к автономности</h3>
+            <div class="timeline">
+                <div class="step">
+                    <div class="step-circle">1</div>
+                    <div class="step-content">
+                        <h4 data-key="step1-title">Экспресс-диагностика</h4>
+                        <p data-key="step1-desc">Анализируем процессы, определяем приоритетные зоны для автоматизации и фиксируем ожидаемый ROI.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-circle">2</div>
+                    <div class="step-content">
+                        <h4 data-key="step2-title">Сборка экосистемы</h4>
+                        <p data-key="step2-desc">Настраиваем изолированные базы знаний, системные промпты и сценарии интеграции. Тестируем на реальных кейсах.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-circle">3</div>
+                    <div class="step-content">
+                        <h4 data-key="step3-title">Передача контроля</h4>
+                        <p data-key="step3-desc">Проводим практическую сессию, передаем документацию и шаблоны. Система готова к работе без поддержки.</p>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 2.5rem;">
+                <a href="#offer" class="btn btn-primary" data-key="proc-btn">Запросить диагностику проекта</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="expertise" id="faq">
+        <div class="container">
+            <div class="expertise-header">
+                <span class="tagline-small" data-key="faq-tagline">FAQ • Вопросы и ответы</span>
+                <h2 class="section-title" data-key="faq-title">Частые вопросы о внедрении ИИ</h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <span class="skill-num">Q1</span>
+                    <h4 data-key="faq1-q">Как обеспечивается конфиденциальность данных и соблюдение NDA?</h4>
+                    <p data-key="faq1-a">Мы выстраиваем закрытый цифровой контур с изолированными базами знаний и запретом на обучение публичных моделей на ваших данных. Работа ведётся в соответствии с NDA и стандартами EU AI Act.</p>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-num">Q2</span>
+                    <h4 data-key="faq2-q">С чего начинается работа и как быстро виден первый результат?</h4>
+                    <p data-key="faq2-a">Мы идём по маршруту «Диагностика → Стратегия → ИИ-решение → Внедрение». Начинаем с 30-минутной диагностической сессии по 2–3 процессам, затем собираем и тестируем пилот на ваших реальных задачах.</p>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-num">Q3</span>
+                    <h4 data-key="faq3-q">Как исключаются «фантазии» нейросетей при работе с отчётами?</h4>
+                    <p data-key="faq3-a">Для работы с документацией настраиваются персональные RAG-системы на базе ваших PDF, регламентов и Notion. ИИ формирует выводы строго по загруженным источникам с точным цитированием.</p>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-num">Q4</span>
+                    <h4 data-key="faq4-q">Сможет ли команда работать с системой самостоятельно после запуска?</h4>
+                    <p data-key="faq4-a">Да. Мы передаём готовые шаблоны, понятный регламент и документацию, а также проводим практическое обучение команды, чтобы система работала автономно без постоянной внешней поддержки.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="offer" id="offer">
+        <div class="container offer-box">
+            <h2 class="offer-title" data-key="offer-title">Определите потенциал автоматизации вашего бизнеса за 30 минут</h2>
+            <p class="offer-desc" data-key="offer-desc">Бесплатная стратегическая сессия для владельцев бизнеса и независимых консультантов. Разберем вашу операционку и сформируем дорожную карту внедрения ИИ.</p>
+
+            <div class="offer-benefits">
+                <div class="benefit-item" data-key="benefit-1">✓ Перечень процессов для передачи ИИ</div>
+                <div class="benefit-item" data-key="benefit-2">✓ Схема безопасной связки инструментов</div>
+                <div class="benefit-item" data-key="benefit-3">✓ Оценка экономии времени и бюджета</div>
+            </div>
+
+            <form class="offer-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Telegram / WhatsApp" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Ссылка на сайт или сфера деятельности" required>
+                </div>
+                <a href="https://wa.me/21693351903" class="btn btn-primary btn-full" data-key="btn-submit" style="text-align: center; display: block;">Забронировать 30-минутную сессию</a>
+                <p class="form-footer" data-key="form-footer">🔒 Гарантирую полную конфиденциальность обсуждаемой информации.</p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo"><img src="logo.jpg.jpeg" alt="Vitavie AI" class="logo-img"></div>
+                <p data-key="footer-copy">© 2026 Виктория Данилко Шелли — Эксперт по внедрению ИИ</p>
+                <p style="font-size: 0.85rem; opacity: 0.8; margin-top: 0.4rem;">
+                    <a href="#privacy" onclick="openPrivacyModal(event)" data-key="footer-privacy" style="text-decoration: underline;">Конфиденциальность и NDA</a>
+                </p>
+            </div>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/viktoria-danilko-chelly/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:viktoriachelly@gmail.com">Email</a>
+                <a href="https://wa.me/21693351903" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно Политики конфиденциальности и NDA -->
+    <div id="privacy-modal" style="display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.6); z-index: 1000; align-items: center; justify-content: center; padding: 1rem;">
+        <div style="background: #ffffff; max-width: 560px; width: 100%; border-radius: 12px; padding: 2rem; box-shadow: 0 20px 40px rgba(0,0,0,0.2); position: relative;">
+            <button type="button" onclick="closePrivacyModal()" aria-label="Close" style="position: absolute; top: 1rem; right: 1rem; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: #64748b;">&times;</button>
+            <h3 data-key="modal-title" style="margin-bottom: 1rem; color: #0f172a;">Политика конфиденциальности и NDA</h3>
+            <p data-key="modal-text-1" style="font-size: 0.95rem; line-height: 1.6; color: #334155; margin-bottom: 0.8rem;">Данный сайт носит информационный характер, не использует рекламные трекеры и не собирает персональные данные посетителей в фоновом режиме.</p>
+            <p data-key="modal-text-2" style="font-size: 0.95rem; line-height: 1.6; color: #334155; margin-bottom: 1.2rem;">Любая информация о ваших бизнес-процессах, документах и задачах, переданная в ходе диагностической сессии или переписки, защищена режимом строгой конфиденциальности (NDA) и стандартами GDPR / EU AI Act. Юридические реквизиты и договор предоставляются по запросу перед стартом работ.</p>
+            <button type="button" onclick="closePrivacyModal()" class="btn btn-primary" data-key="modal-close" style="padding: 0.6rem 1.4rem;">Понятно</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
